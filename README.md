@@ -4,6 +4,7 @@
 [![Cross-platform checks](https://github.com/dangnhatphi001-vibe-AI/PhantomScrape-Local/actions/workflows/tests.yml/badge.svg)](https://github.com/dangnhatphi001-vibe-AI/PhantomScrape-Local/actions/workflows/tests.yml)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/dangnhatphi001-vibe-ai/phantomscrape-local)](https://m8ven.ai/mcp/dangnhatphi001-vibe-ai/phantomscrape-local?s=readme)
+
 Công cụ lấy web thành Markdown cho AI, chạy trên máy của bạn, không cần thuê scraping API.
 
 ## Cài bằng một lệnh
