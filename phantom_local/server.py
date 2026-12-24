@@ -49,7 +49,7 @@ async def scrape_result(scraper, url, mode, timeout_seconds, max_chars, save):
     return result
 
 
-@mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True))
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, idempotentHint=False, openWorldHint=True))
 async def scrape_url(
     url: str, mode: Mode = "auto", timeout_seconds: float = 45,
     max_chars: int = 20000, save: bool = False,
@@ -64,7 +64,7 @@ async def scrape_url(
     return await scrape_result(scraper, url, mode, timeout_seconds, max_chars, save)
 
 
-@mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True))
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, idempotentHint=False, openWorldHint=True))
 async def scrape_urls(
     urls: list[str], mode: Mode = "auto", timeout_seconds: float = 45,
     max_chars: int = 10000, save: bool = False,
